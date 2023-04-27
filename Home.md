@@ -1,6 +1,6 @@
 # LINUX commands
 ### 1. [ping ](https://github.com/georgyiliev/commands/wiki/ping) 
-###2. [CLOCKDIFF](https://github.com/georgyiliev/commands/wiki/CLOCKDIFF)
+### 2. [CLOCKDIFF](https://github.com/georgyiliev/commands/wiki/CLOCKDIFF)
 ### 3. [ifconfig](https://github.com/georgyiliev/commands/wiki/ifconfig)
 ### 4. [ipconfig](https://github.com/georgyiliev/commands/wiki/ipconfig)
 ### 5. [lpc](https://github.com/georgyiliev/commands/wiki/lpc)
