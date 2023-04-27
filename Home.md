@@ -1,1 +1,2 @@
-Welcome to the commands wiki!
+# LINUX commands
+[ping ](https://github.com/georgyiliev/commands/wiki/ping) 
