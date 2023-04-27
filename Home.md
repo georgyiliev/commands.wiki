@@ -1,5 +1,5 @@
 # LINUX commands
-## [ping ](https://github.com/georgyiliev/commands/wiki/ping) 
+## 1.[Topic Title] [ping ](https://github.com/georgyiliev/commands/wiki/ping) 
 ## [CLOCKDIFF](https://github.com/georgyiliev/commands/wiki/CLOCKDIFF)
 ## [ifconfig](https://github.com/georgyiliev/commands/wiki/ifconfig)
 ## [ipconfig](https://github.com/georgyiliev/commands/wiki/ipconfig)
@@ -7,3 +7,4 @@
 ## [LVMDUMP](https://github.com/georgyiliev/commands/wiki/LVMDUMP)
 ## [SLN](https://github.com/georgyiliev/commands/wiki/SLN)
 ## [ARP](https://github.com/georgyiliev/commands/wiki/arp)
+## [lpinfo](https://github.com/georgyiliev/commands/wiki/lpinfo)
